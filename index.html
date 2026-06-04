@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Sistema de Control de Calificaciones</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <div class="contenedor">
+
+        <h1>Sistema de Control de Calificaciones</h1>
+
+        <h2>Registro de Estudiantes</h2>
+
+        <div class="formulario">
+
+            <div>
+                <label>Número de Cuenta</label>
+                <input type="text" id="cuenta">
+            </div>
+
+            <div>
+                <label>Nombre del Estudiante</label>
+                <input type="text" id="nombre">
+            </div>
+
+            <div>
+                <label>Asignatura</label>
+                <input type="text" id="asignatura">
+            </div>
+
+            <div>
+                <label>Nota I Parcial</label>
+                <input type="number" id="parcial1" min="0" max="100">
+            </div>
+
+            <div>
+                <label>Nota II Parcial</label>
+                <input type="number" id="parcial2" min="0" max="100">
+            </div>
+
+            <div>
+                <label>Nota III Parcial</label>
+                <input type="number" id="parcial3" min="0" max="100">
+            </div>
+
+        </div>
+
+        <div class="botones">
+            <button id="guardar">Guardar Registro</button>
+        </div>
+
+        <div class="busqueda">
+            <label>Buscar Estudiante</label>
+            <input type="text" id="buscar" placeholder="Ingrese el nombre del estudiante">
+        </div>
+
+        <div class="estadisticas">
+            <p>Total Estudiantes: <span id="total">0</span></p>
+            <p>Aprobados: <span id="aprobados">0</span></p>
+            <p>Reprobados: <span id="reprobados">0</span></p>
+            <p>Promedio General: <span id="promedioGeneral">0</span></p>
+        </div>
+
+        <h2>Tabla de Resultados</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Cuenta</th>
+                    <th>Nombre</th>
+                    <th>Asignatura</th>
+                    <th>Parcial I</th>
+                    <th>Parcial II</th>
+                    <th>Parcial III</th>
+                    <th>Promedio</th>
+                    <th>Estado</th>
+                    <th>Acciones</th>
+                </tr>
+            </thead>
+
+            <tbody id="tablaEstudiantes">
+            </tbody>
+        </table>
+
+    </div>
+
+    <script src="renderer.js"></script>
+
+</body>
+
+</html>
